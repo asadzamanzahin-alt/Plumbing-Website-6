@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pipevora | Plumbing Solutions in Austin, TX</title>
+  <meta
+    name="description"
+    content="From unexpected leaks to planned upgrades, Pipevora delivers dependable plumbing services that keep your home running smoothly. Get clear communication, careful workmanship, and solutions built to last."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --page-bg: #F6F8FC;
+      --white: #FFFFFF;
+      --ink: #14162B;
+      --body: #545871;
+      --muted: #8A8FA3;
+      --purple: #6B67F0;
+      --purple-hover: #5A56E0;
+      --lavender: #C9CCF8;
+      --dark-button: #1E2030;
+      --dark-button-hover: #3A3870;
+      --footer-bg: #0E0D2E;
+      --border: #DDE1EC;
+      --nav-border: #E8EBF3;
+      --star: #F5A524;
+      --cyan-bg: #BFE7F1;
+      --cyan-chip: #4E9FB5;
+      --peach-bg: #FCD8AA;
+      --peach-chip: #EE8A3A;
+      --lavender-bg: #C9CCF8;
+      --lavender-chip: #6B67F0;
+      --pink-bg: #F8CBC4;
+      --pink-chip: #E2707F;
+      --mint-bg: #AEE0D0;
+      --mint-chip: #3C9C80;
+      --shadow-note: 0 1px 2px rgba(20, 22, 43, 0.12), 0 4px 10px rgba(20, 22, 43, 0.08);
+      --shadow-form: 0 1px 2px rgba(20, 22, 43, 0.05), 0 12px 32px rgba(20, 22, 43, 0.06);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      background: var(--page-bg);
+      color: var(--ink);
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--purple);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Typography */
+    .h1 {
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-size: 56px;
+      line-height: 64.4px;
+      letter-spacing: -1.12px;
+      color: var(--ink);
+    }
+
+    .h2 {
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-size: 42px;
+      line-height: 50.4px;
+      letter-spacing: -0.63px;
+      color: var(--ink);
+    }
+
+    .h3 {
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 27px;
+      letter-spacing: -0.1px;
+      color: var(--ink);
+    }
+
+    .eyebrow {
+      font-family: "Inter", sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 19.6px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--purple);
+    }
+
+    .lead {
+      font-size: 18px;
+      line-height: 29.7px;
+      color: var(--body);
+    }
+
+    .body-text {
+      font-size: 16px;
+      line-height: 25.6px;
+      color: var(--body);
+    }
+
+    .small-text {
+      font-size: 14px;
+      line-height: 21.7px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 44px;
+      padding: 13px 24px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      font-weight: 500;
+      font-size: 15px;
+      line-height: 18px;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-purple {
+      background: var(--purple);
+      color: #fff;
+    }
+    .btn-purple:hover {
+      background: var(--purple-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-dark {
+      background: var(--dark-button);
+      color: #fff;
+    }
+    .btn-dark:hover {
+      background: var(--dark-button-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: #fff;
+      border-color: var(--border);
+      color: var(--ink);
+    }
+    .btn-outline:hover {
+      border-color: var(--purple);
+      color: var(--purple);
+      transform: translateY(-1px);
+    }
+
+    .btn-light {
+      background: #fff;
+      color: var(--ink);
+    }
+    .btn-light:hover {
+      background: #F0F1FF;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost-dark {
+      background: transparent;
+      border-color: rgba(255, 255, 255, 0.35);
+      color: #fff;
+    }
+    .btn-ghost-dark:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-1px);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .btn:hover {
+        transform: none;
+      }
+    }
+
+    /* Header / Nav */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: 72px;
+      background: rgba(246, 248, 252, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--nav-border);
+      padding: 0 40px;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      height: 100%;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--purple);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    .logo-text {
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-size: 22px;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+      transition: color 0.2s ease;
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--purple);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background: var(--purple);
+      border-radius: 999px;
+    }
+
+    .nav-cta {
+      width: 156px;
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-panel {
+      display: none;
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 72px;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 12px 32px rgba(20, 22, 43, 0.08);
+      padding: 16px 20px 24px;
+      flex-direction: column;
+      gap: 6px;
+      animation: slideDown 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .mobile-panel.open {
+      display: flex;
+    }
+
+    .mobile-panel a.m-link {
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .mobile-panel a.m-link:hover {
+      background: var(--page-bg);
+      color: var(--purple);
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Sections */
+    .section {
+      padding: 96px 40px;
+    }
+
+    .section-bg-page { background: var(--page-bg); }
+    .section-bg-white { background: var(--white); }
+
+    /* Hero */
+    .hero-section {
+      padding: 56px 40px 96px;
+      background: var(--page-bg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 572px 574px;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--border);
+    }
+
+    .eyebrow-pill span {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      color: var(--purple);
+      text-transform: uppercase;
+    }
+
+    .hero-h1 { margin-top: 24px; }
+    .hero-lead { margin-top: 20px; max-width: 540px; }
+
+    .hero-checklist {
+      list-style: none;
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hero-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--body);
+    }
+
+    .check-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--purple);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      margin-top: 32px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-mosaic {
+      display: grid;
+      grid-template-columns: 278px 278px;
+      gap: 18px;
+    }
+
+    .mosaic-left {
+      position: relative;
+      height: 500px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #E8EBF3;
+    }
+
+    .mosaic-left img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .note-card {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      width: 246px;
+      min-height: 114px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-note);
+    }
+
+    .note-card-title {
+      font-weight: 600;
+      font-size: 15px;
+      line-height: 20px;
+      color: var(--ink);
+    }
+
+    .note-card-text {
+      margin-top: 4px;
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--body);
+    }
+
+    .mosaic-right {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .area-card {
+      height: 146px;
+      border-radius: 18px;
+      background: var(--mint-bg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .area-card-title {
+      font-family: "Poppins", sans-serif;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 26px;
+      color: var(--ink);
+      margin-top: 10px;
+    }
+
+    .area-card-text {
+      margin-top: 4px;
+      font-size: 14px;
+      line-height: 20px;
+      color: rgba(20, 22, 43, 0.75);
+    }
+
+    .mosaic-portrait {
+      height: 338px;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #E8EBF3;
+    }
+
+    .mosaic-portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    /* Benefits */
+    .benefits-section {
+      padding: 0 40px 96px;
+      background: var(--page-bg);
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .benefit-card {
+      min-height: 261px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .icon-chip-lg {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: var(--lavender);
+      color: var(--purple);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 584px 552px;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .about-frame {
+      background: var(--peach-bg);
+      border-radius: 24px;
+      padding: 16px;
+    }
+
+    .about-frame img {
+      width: 100%;
+      aspect-ratio: 552 / 440;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+
+    /* Services */
+    .services-header {
+      display: grid;
+      grid-template-columns: 568px 568px;
+      gap: 64px;
+      align-items: end;
+    }
+
+    .services-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      height: 280px;
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      scroll-margin-top: 96px;
+    }
+
+    .icon-chip-sm {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Why */
+    .why-top {
+      display: grid;
+      grid-template-columns: 578px 578px;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .why-bottom {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .why-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 14px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .why-card.wide { min-height: 240px; }
+    .why-card.std { min-height: 247px; }
+
+    .big-num {
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 56px;
+      line-height: 56px;
+      letter-spacing: -1.12px;
+      color: rgba(20, 22, 43, 0.85);
+    }
+
+    .why-drop {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      width: 132px;
+      height: 170px;
+      pointer-events: none;
+    }
+
+    /* Centered Headers */
+    .centered-header {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    /* Work */
+    .work-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .work-card {
+      min-height: 474px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .work-img-wrap {
+      height: 276px;
+      overflow: hidden;
+      background: var(--page-bg);
+    }
+
+    .work-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .work-card:hover .work-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .work-card:hover .work-img-wrap img { transform: none; }
+    }
+
+    .work-body {
+      padding: 24px;
+      flex: 1;
+    }
+
+    .tag-pill {
+      display: inline-block;
+      background: var(--lavender);
+      color: var(--ink);
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 18px;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .testimonial-card {
+      min-height: 365px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stars {
+      display: flex;
+      gap: 4px;
+      color: var(--star);
+    }
+
+    .quote-text {
+      font-family: "Poppins", sans-serif;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 31px;
+      color: var(--ink);
+      margin-top: 24px;
+    }
+
+    .divider {
+      border: 0;
+      border-top: 1px solid var(--nav-border);
+      margin: 24px 0;
+    }
+
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 999px;
+      background: var(--lavender);
+      color: var(--purple);
+      font-weight: 600;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    /* Pricing */
+    .pricing-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .price-card {
+      min-height: 492px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price-card.featured {
+      background: var(--lavender);
+      border-color: var(--purple);
+    }
+
+    .most-requested {
+      display: inline-block;
+      background: var(--purple);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      line-height: 1;
+    }
+
+    .price-val {
+      font-family: "Poppins", sans-serif;
+      font-weight: 700;
+      font-size: 44px;
+      line-height: 44px;
+      letter-spacing: -0.88px;
+      color: var(--ink);
+    }
+
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 473px 663px;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .faq-sticky {
+      position: sticky;
+      top: 120px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .faq-q {
+      font-family: "Poppins", sans-serif;
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 25.2px;
+      color: var(--ink);
+    }
+
+    .faq-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      background: var(--page-bg);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .faq-icon svg {
+      transition: transform 0.3s ease;
+    }
+
+    .faq-item.open .faq-icon {
+      background: var(--lavender);
+      color: var(--purple);
+    }
+
+    .faq-item.open .faq-icon svg {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+    }
+
+    .faq-item.open .faq-panel {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-panel-inner p {
+      padding-top: 12px;
+      font-size: 16px;
+      line-height: 25.6px;
+      color: var(--body);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 516px 620px;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .contact-rows {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .contact-chip {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--lavender);
+      color: var(--purple);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .form-card {
+      background: #fff;
+      border: 1px solid #EEF0F6;
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: var(--shadow-form);
+    }
+
+    .form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .field-label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 18.2px;
+      color: var(--ink);
+    }
+
+    .input-ctrl {
+      width: 100%;
+      height: 48px;
+      background: var(--page-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 16px;
+      color: var(--ink);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .input-ctrl::placeholder {
+      color: var(--muted);
+    }
+
+    .input-ctrl:focus {
+      outline: none;
+      border-color: var(--purple);
+      box-shadow: 0 0 0 3px rgba(107, 103, 240, 0.15);
+    }
+
+    .input-ctrl.is-error {
+      border-color: #E5484D;
+    }
+
+    .input-ctrl.is-error:focus {
+      box-shadow: 0 0 0 3px rgba(229, 72, 77, 0.14);
+    }
+
+    .select-wrap {
+      position: relative;
+    }
+    .select-wrap select {
+      appearance: none;
+      padding-right: 40px;
+    }
+    .select-chevron {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: var(--body);
+    }
+
+    textarea.input-ctrl {
+      height: 130px;
+      resize: vertical;
+    }
+
+    .err-msg {
+      margin-top: 6px;
+      font-size: 13px;
+      line-height: 18px;
+      color: #E5484D;
+      display: none;
+    }
+
+    .err-msg.visible {
+      display: block;
+    }
+
+    .success-panel {
+      display: none;
+      min-height: 360px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .success-panel.visible {
+      display: flex;
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      clip-path: inset(50%);
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--footer-bg);
+      color: #fff;
+      padding: 80px 40px 32px;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .footer-hr {
+      border: 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      margin: 56px 0;
+    }
+
+    .footer-cols {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr 1fr;
+      gap: 48px;
+    }
+
+    .footer-col h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .footer-col a,
+    .footer-col li {
+      font-size: 14px;
+      line-height: 21px;
+      color: rgba(255, 255, 255, 0.68);
+      transition: color 0.2s ease;
+    }
+
+    .footer-col a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    /* Responsive: Tablet (810 - 1199px) */
+    @media (max-width: 1199px) {
+      .site-header { padding: 0 32px; }
+      .section { padding: 96px 32px; }
+      .hero-section { padding: 48px 32px 96px; }
+      .benefits-section { padding: 0 32px 96px; }
+      .site-footer { padding: 80px 32px 32px; }
+
+      .h1 { font-size: 46px; line-height: 1.15; letter-spacing: -0.92px; }
+      .h2 { font-size: 36px; line-height: 1.2; letter-spacing: -0.54px; }
+
+      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      .hero-mosaic { grid-template-columns: 1fr 1fr; }
+      .mosaic-left { height: 420px; }
+      .mosaic-portrait { height: 258px; }
+
+      .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .services-header { grid-template-columns: 1fr; gap: 24px; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-top { grid-template-columns: 1fr; gap: 32px; }
+      .why-bottom { grid-template-columns: repeat(2, 1fr); }
+      .work-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+      .pricing-grid { grid-template-columns: 1fr; }
+      .faq-grid { grid-template-columns: 1fr; gap: 40px; }
+      .faq-sticky { position: static; }
+      .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .footer-cols { grid-template-columns: repeat(2, 1fr); gap: 36px; }
+    }
+
+    /* Responsive: Mobile (<810px) */
+    @media (max-width: 809px) {
+      .site-header { padding: 0 20px; }
+      .nav-links, .nav-cta { display: none; }
+      .mobile-toggle { display: inline-flex; }
+
+      .section { padding: 72px 20px; }
+      .hero-section { padding: 36px 20px 72px; }
+      .benefits-section { padding: 0 20px 72px; }
+      .site-footer { padding: 64px 20px 28px; }
+
+      .h1 { font-size: 38px; line-height: 1.15; letter-spacing: -0.76px; }
+      .h2 { font-size: 30px; line-height: 1.2; letter-spacing: -0.45px; }
+      .lead { font-size: 16px; line-height: 26.4px; }
+
+      .hero-actions { flex-direction: column; align-items: stretch; }
+      .hero-actions .btn { width: 100%; }
+
+      .hero-mosaic { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .mosaic-left { height: 290px; }
+      .note-card { left: 10px; right: 10px; bottom: 10px; width: auto; min-height: auto; padding: 10px 12px; }
+      .note-card-title { font-size: 13px; line-height: 17px; }
+      .note-card-text { font-size: 12px; line-height: 16px; }
+      .area-card { height: auto; min-height: 112px; padding: 14px; }
+      .area-card-title { font-size: 17px; }
+      .area-card-text { font-size: 12px; line-height: 16px; }
+      .mosaic-portrait { height: 166px; }
+
+      .benefits-grid,
+      .services-grid,
+      .why-bottom,
+      .work-grid,
+      .testimonials-grid,
+      .pricing-grid,
+      .form-row-2,
+      .footer-cols {
+        grid-template-columns: 1fr;
+      }
+
+      .form-card { padding: 24px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="#top" class="logo" aria-label="Pipevora Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+          </svg>
+        </span>
+        <span class="logo-text">Pipevora</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-purple nav-cta">Book a Service</a>
+
+      <button type="button" class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="mobilePanel" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobilePanel" class="mobile-panel" aria-label="Mobile navigation">
+      <a href="#top" class="m-link">Home</a>
+      <a href="#about" class="m-link">About</a>
+      <a href="#services" class="m-link">Services</a>
+      <a href="#testimonials" class="m-link">Testimonials</a>
+      <a href="#pricing" class="m-link">Pricing</a>
+      <a href="#contact" class="m-link">Contact</a>
+      <a href="#contact" class="btn btn-purple" style="margin-top: 8px; width: 100%;">Book a Service</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow-pill">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6B67F0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+            </svg>
+            <span>YOUR LOCAL PLUMBING PARTNER</span>
+          </div>
+
+          <h1 class="h1 hero-h1">Plumbing Solutions.<br />A Better Flow.</h1>
+          <p class="lead hero-lead">
+            From unexpected leaks to planned upgrades, Pipevora delivers dependable plumbing services that keep your home running smoothly. Get clear communication, careful workmanship, and solutions built to last.
+          </p>
+
+          <ul class="hero-checklist">
+            <li>
+              <span class="check-dot" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              Friendly professionals
+            </li>
+            <li>
+              <span class="check-dot" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              Clear estimates
+            </li>
+            <li>
+              <span class="check-dot" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </span>
+              Work done with care
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-dark" style="min-width: 156px;">Book a Service</a>
+            <a href="#about" class="btn btn-outline" style="min-width: 167px;">Watch Our Story</a>
+          </div>
+        </div>
+
+        <div class="hero-mosaic">
+          <div class="mosaic-left">
+            <img src="./public/images/hero-plumber.jpg" alt="Pipevora plumber working on pipes under a sink" fetchpriority="high" />
+            <div class="note-card">
+              <p class="note-card-title">Clear estimates before work begins</p>
+              <p class="note-card-text">Know the recommended work up front.</p>
+            </div>
+          </div>
+
+          <div class="mosaic-right">
+            <div class="area-card">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14162B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <p class="area-card-title">Austin, TX</p>
+              <p class="area-card-text">Serving Austin and nearby communities.</p>
+            </div>
+
+            <div class="mosaic-portrait">
+              <img src="./public/images/hero-portrait.jpg" alt="Smiling Pipevora plumber in blue cap and work jacket" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits-section">
+      <div class="container benefits-grid">
+        <div class="benefit-card reveal">
+          <div class="icon-chip-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3 class="h3" style="margin-top: 24px; max-width: 229px;">Licensed &amp; Insured Professionals</h3>
+          <p class="body-text" style="margin-top: 10px;">Service delivered with care and accountability.</p>
+        </div>
+
+        <div class="benefit-card reveal" style="transition-delay: 0.08s;">
+          <div class="icon-chip-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+          </div>
+          <h3 class="h3" style="margin-top: 24px; max-width: 229px;">Responsive Scheduling</h3>
+          <p class="body-text" style="margin-top: 10px;">Convenient appointment options for everyday plumbing needs.</p>
+        </div>
+
+        <div class="benefit-card reveal" style="transition-delay: 0.16s;">
+          <div class="icon-chip-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M14 8H8"/><path d="M16 12H8"/><path d="M13 16H8"/></svg>
+          </div>
+          <h3 class="h3" style="margin-top: 24px; max-width: 229px;">Upfront Estimates</h3>
+          <p class="body-text" style="margin-top: 10px;">Understand the recommended work before it begins.</p>
+        </div>
+
+        <div class="benefit-card reveal" style="transition-delay: 0.24s;">
+          <div class="icon-chip-lg" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3 class="h3" style="margin-top: 24px; max-width: 229px;">Workmanship You Can Trust</h3>
+          <p class="body-text" style="margin-top: 10px;">Practical solutions and a tidy work area.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-bg-white">
+      <div class="container about-grid">
+        <div class="about-frame reveal">
+          <img src="./public/images/about-pipes.jpg" alt="Close-up of a plumber's hands repairing pipes under a sink" loading="lazy" />
+        </div>
+        <div class="reveal" style="transition-delay: 0.08s;">
+          <p class="eyebrow">WHO WE ARE</p>
+          <h2 class="h2" style="margin-top: 12px;">Good Service Starts<br />with Listening.</h2>
+          <p class="lead" style="margin-top: 20px;">
+            Plumbing problems can disrupt your whole day. Pipevora makes the process simpler with thoughtful advice, clear next steps, and workmanship focused on the needs of your property. Whether it is a small repair or a larger improvement, we treat every job with attention and respect.
+          </p>
+          <div style="margin-top: 32px;">
+            <a href="#why" class="btn btn-dark" style="min-width: 203px;">Get to Know Pipevora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section section-bg-page">
+      <div class="container">
+        <div class="services-header reveal">
+          <div>
+            <p class="eyebrow">WHAT WE DO</p>
+            <h2 class="h2" style="margin-top: 12px;">Practical Plumbing Help<br />for Every Day.</h2>
+          </div>
+          <div>
+            <p class="lead">
+              From routine maintenance to urgent repairs, explore services designed to protect your home and restore your peace of mind.
+            </p>
+            <div style="margin-top: 20px;">
+              <a href="#contact" class="btn btn-dark" style="min-width: 168px;">Explore Services</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article id="leak-repair" class="service-card reveal" style="background: var(--cyan-bg);">
+            <div>
+              <span class="icon-chip-sm" style="background: var(--cyan-chip);" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+              </span>
+              <h3 class="h3" style="margin-top: 20px;">Leak Detection &amp; Repair</h3>
+            </div>
+            <p class="small-text" style="color: rgba(20, 22, 43, 0.72);">Find the source, limit water waste, and address leaks before they cause more damage.</p>
+          </article>
+
+          <article id="drain-cleaning" class="service-card reveal" style="background: var(--peach-bg); transition-delay: 0.08s;">
+            <div>
+              <span class="icon-chip-sm" style="background: var(--peach-chip);" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              </span>
+              <h3 class="h3" style="margin-top: 20px;">Drain Cleaning</h3>
+            </div>
+            <p class="small-text" style="color: rgba(20, 22, 43, 0.72);">Clear common blockages and help restore smooth drainage.</p>
+          </article>
+
+          <article id="water-heater" class="service-card reveal" style="background: var(--lavender-bg); transition-delay: 0.16s;">
+            <div>
+              <span class="icon-chip-sm" style="background: var(--lavender-chip);" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg>
+              </span>
+              <h3 class="h3" style="margin-top: 20px;">Water Heater Services</h3>
+            </div>
+            <p class="small-text" style="color: rgba(20, 22, 43, 0.72);">Repair, maintain, or replace water heaters based on your needs and system type.</p>
+          </article>
+
+          <article id="kitchen-plumbing" class="service-card reveal" style="background: var(--pink-bg); transition-delay: 0.24s;">
+            <div>
+              <span class="icon-chip-sm" style="background: var(--pink-chip);" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/></svg>
+              </span>
+              <h3 class="h3" style="margin-top: 20px;">Kitchen Plumbing</h3>
+            </div>
+            <p class="small-text" style="color: rgba(20, 22, 43, 0.72);">Help with faucets, sinks, garbage disposals, and kitchen water connections.</p>
+          </article>
+
+          <article id="bathroom-plumbing" class="service-card reveal" style="background: var(--mint-bg); transition-delay: 0.32s;">
+            <div>
+              <span class="icon-chip-sm" style="background: var(--mint-chip);" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/><line x1="10" x2="8" y1="5" y2="7"/><line x1="2" x2="22" y1="12" y2="12"/><line x1="7" x2="7" y1="19" y2="21"/><line x1="17" x2="17" y1="19" y2="21"/></svg>
+              </span>
+              <h3 class="h3" style="margin-top: 20px;">Bathroom Plumbing</h3>
+            </div>
+            <p class="small-text" style="color: rgba(20, 22, 43, 0.72);">Repairs and installations for toilets, showers, tubs, faucets, and fixtures.</p>
+          </article>
+
+          <article id="pipe-repair" class="service-card reveal" style="background: var(--cyan-bg); transition-delay: 0.4s;">
+            <div>
+              <span class="icon-chip-sm" style="background: var(--cyan-chip);" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <h3 class="h3" style="margin-top: 20px;">Pipe Repair &amp; Replacement</h3>
+            </div>
+            <p class="small-text" style="color: rgba(20, 22, 43, 0.72);">Resolve damaged, corroded, or leaking pipes with a suitable repair plan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section id="why" class="section section-bg-page">
+      <div class="container">
+        <div class="why-top">
+          <div class="reveal">
+            <p class="eyebrow">THE PIPEVORA DIFFERENCE</p>
+            <h2 class="h2" style="margin-top: 12px;">Reliable Work.<br />Respectful Service.</h2>
+            <p class="lead" style="margin-top: 16px;">
+              You deserve to know what is happening in your home and what it will take to fix it. Our approach keeps you informed from the first conversation to the final check.
+            </p>
+          </div>
+
+          <div class="why-card wide reveal" style="background: var(--lavender-bg); transition-delay: 0.08s;">
+            <svg class="why-drop" viewBox="0 0 140 180" fill="none" aria-hidden="true"><path d="M70 12C70 12 126 76 126 116C126 146.928 100.928 172 70 172C39.0721 172 14 146.928 14 116C14 76 70 12 70 12Z" stroke="rgba(255,255,255,0.5)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="big-num">01</span>
+            <div style="margin-top: 24px;">
+              <h3 class="h3">Clear Recommendations</h3>
+              <p class="body-text" style="margin-top: 8px; color: rgba(20, 22, 43, 0.75);">We explain the issue and discuss sensible options.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="why-bottom">
+          <div class="why-card std reveal" style="background: var(--mint-bg); transition-delay: 0.08s;">
+            <svg class="why-drop" viewBox="0 0 140 180" fill="none" aria-hidden="true"><path d="M70 12C70 12 126 76 126 116C126 146.928 100.928 172 70 172C39.0721 172 14 146.928 14 116C14 76 70 12 70 12Z" stroke="rgba(255,255,255,0.5)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="big-num">02</span>
+            <div style="margin-top: 24px;">
+              <h3 class="h3">Respect for Your Home</h3>
+              <p class="body-text" style="margin-top: 8px; color: rgba(20, 22, 43, 0.75);">We work carefully and clean up the work area.</p>
+            </div>
+          </div>
+
+          <div class="why-card std reveal" style="background: var(--peach-bg); transition-delay: 0.16s;">
+            <svg class="why-drop" viewBox="0 0 140 180" fill="none" aria-hidden="true"><path d="M70 12C70 12 126 76 126 116C126 146.928 100.928 172 70 172C39.0721 172 14 146.928 14 116C14 76 70 12 70 12Z" stroke="rgba(255,255,255,0.5)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="big-num">03</span>
+            <div style="margin-top: 24px;">
+              <h3 class="h3">Solutions That Fit</h3>
+              <p class="body-text" style="margin-top: 8px; color: rgba(20, 22, 43, 0.75);">Recommendations are based on your plumbing system and priorities.</p>
+            </div>
+          </div>
+
+          <div class="why-card std reveal" style="background: var(--cyan-bg); transition-delay: 0.24s;">
+            <svg class="why-drop" viewBox="0 0 140 180" fill="none" aria-hidden="true"><path d="M70 12C70 12 126 76 126 116C126 146.928 100.928 172 70 172C39.0721 172 14 146.928 14 116C14 76 70 12 70 12Z" stroke="rgba(255,255,255,0.5)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="big-num">04</span>
+            <div style="margin-top: 24px;">
+              <h3 class="h3">Communication You Can Count On</h3>
+              <p class="body-text" style="margin-top: 8px; color: rgba(20, 22, 43, 0.75);">Know what to expect before, during, and after the visit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="section section-bg-white">
+      <div class="container">
+        <div class="centered-header reveal">
+          <p class="eyebrow">WORK THAT MAKES A DIFFERENCE</p>
+          <h2 class="h2" style="margin-top: 12px;">From Plumbing Problems<br />to Peace of Mind.</h2>
+          <p class="lead" style="margin-top: 16px;">Explore examples of common improvements Pipevora can help homeowners plan.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <div class="work-img-wrap">
+              <img src="./public/images/work-bathroom.jpg" alt="Bright modern bathroom with freestanding tub and wood-panel walls" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <span class="tag-pill">Bathroom</span>
+              <h3 class="h3" style="margin-top: 12px;">Bathroom Fixture Refresh</h3>
+              <p class="body-text" style="margin-top: 8px;">Swapped dated fixtures for a new rainfall shower, low-flow toilet, and matching faucets in a Hyde Park bungalow.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" style="transition-delay: 0.08s;">
+            <div class="work-img-wrap">
+              <img src="./public/images/work-kitchen.jpg" alt="Hand turning on a chrome kitchen faucet and sink" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <span class="tag-pill">Kitchen</span>
+              <h3 class="h3" style="margin-top: 12px;">Kitchen Sink &amp; Faucet Upgrade</h3>
+              <p class="body-text" style="margin-top: 8px;">Installed a deep single-basin sink, pull-down faucet, and new shut-off valves for a busy family kitchen.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" style="transition-delay: 0.16s;">
+            <div class="work-img-wrap">
+              <img src="./public/images/work-pipes.jpg" alt="Close-up of brass pipe valves and fittings" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <span class="tag-pill">Pipes</span>
+              <h3 class="h3" style="margin-top: 12px;">Pipe Repair Project</h3>
+              <p class="body-text" style="margin-top: 8px;">Traced a slab-adjacent leak, replaced a corroded copper section, and pressure-tested the full line.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section section-bg-page">
+      <div class="container">
+        <div class="centered-header reveal">
+          <p class="eyebrow">CUSTOMER STORIES</p>
+          <h2 class="h2" style="margin-top: 12px;">Service That Leaves<br />a Good Impression.</h2>
+          <p class="lead" style="margin-top: 16px;">We aim to make every service visit clear, respectful, and dependable.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between;">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>★★★★★</span>
+                </div>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#C9CCF8" stroke="#C9CCF8" stroke-width="1.5" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+              </div>
+              <blockquote class="quote-text">“The plumber explained the issue clearly and walked me through every option. The whole process felt straightforward and fair.”</blockquote>
+            </div>
+            <div>
+              <hr class="divider" />
+              <div style="display: flex; align-items: center; gap: 14px;">
+                <span class="avatar" aria-hidden="true">JM</span>
+                <div>
+                  <p style="font-size: 15px; font-weight: 600;">Jordan M.</p>
+                  <p style="font-size: 14px; color: var(--body);">South Austin, TX</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" style="transition-delay: 0.08s;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between;">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>★★★★★</span>
+                </div>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#C9CCF8" stroke="#C9CCF8" stroke-width="1.5" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+              </div>
+              <blockquote class="quote-text">“Booking took two minutes, they showed up on time, and the work area was left spotless. Great communication from start to finish.”</blockquote>
+            </div>
+            <div>
+              <hr class="divider" />
+              <div style="display: flex; align-items: center; gap: 14px;">
+                <span class="avatar" aria-hidden="true">TR</span>
+                <div>
+                  <p style="font-size: 15px; font-weight: 600;">Taylor R.</p>
+                  <p style="font-size: 14px; color: var(--body);">Round Rock, TX</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal" style="transition-delay: 0.16s;">
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between;">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>★★★★★</span>
+                </div>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#C9CCF8" stroke="#C9CCF8" stroke-width="1.5" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+              </div>
+              <blockquote class="quote-text">“They told us what needed fixing now and what could safely wait. No upselling, just honest advice. We’ll use them again.”</blockquote>
+            </div>
+            <div>
+              <hr class="divider" />
+              <div style="display: flex; align-items: center; gap: 14px;">
+                <span class="avatar" aria-hidden="true">CL</span>
+                <div>
+                  <p style="font-size: 15px; font-weight: 600;">Casey L.</p>
+                  <p style="font-size: 14px; color: var(--body);">Cedar Park, TX</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section section-bg-white">
+      <div class="container">
+        <div class="centered-header reveal">
+          <p class="eyebrow">SIMPLE STARTING OPTIONS</p>
+          <h2 class="h2" style="margin-top: 12px;">Know What to Expect.</h2>
+          <p class="lead" style="margin-top: 16px;">Clear, upfront starting rates for the jobs we do most. You’ll always get a firm quote before any work begins.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <div>
+              <div style="min-height: 30px;"></div>
+              <h3 class="h3" style="margin-top: 16px;">Basic Repair Visit</h3>
+              <div style="margin-top: 16px; display: flex; align-items: baseline; gap: 8px;">
+                <span style="color: var(--body);">From</span>
+                <span class="price-val">$149</span>
+              </div>
+              <hr class="divider" />
+              <p style="font-size: 15px; font-weight: 600;">Best for</p>
+              <p class="body-text" style="margin-top: 6px;">Select minor repairs and an initial assessment.</p>
+              <p style="font-size: 15px; font-weight: 600; margin-top: 20px;">Includes</p>
+              <p class="body-text" style="margin-top: 6px;">Issue review, recommended next steps, and pricing explanation before additional work.</p>
+            </div>
+            <a href="#contact" class="btn btn-outline plan-btn" data-service="Leak Repair" style="width: 100%; margin-top: 32px;">Book a Visit</a>
+          </article>
+
+          <article class="price-card featured reveal" style="transition-delay: 0.08s;">
+            <div>
+              <div style="min-height: 30px;">
+                <span class="most-requested">MOST REQUESTED</span>
+              </div>
+              <h3 class="h3" style="margin-top: 16px;">Standard Plumbing Service</h3>
+              <div style="margin-top: 16px; display: flex; align-items: baseline; gap: 8px;">
+                <span style="color: var(--body);">From</span>
+                <span class="price-val">$249</span>
+              </div>
+              <hr class="divider" style="border-top-color: rgba(107, 103, 240, 0.2);" />
+              <p style="font-size: 15px; font-weight: 600;">Best for</p>
+              <p class="body-text" style="margin-top: 6px;">Common repair or fixture-service needs.</p>
+              <p style="font-size: 15px; font-weight: 600; margin-top: 20px;">Includes</p>
+              <p class="body-text" style="margin-top: 6px;">Assessment, agreed service work, and a basic completion review, subject to the final scope.</p>
+            </div>
+            <a href="#contact" class="btn btn-purple plan-btn" data-service="Kitchen Plumbing" style="width: 100%; margin-top: 32px;">Book Standard</a>
+          </article>
+
+          <article class="price-card reveal" style="transition-delay: 0.16s;">
+            <div>
+              <div style="min-height: 30px;"></div>
+              <h3 class="h3" style="margin-top: 16px;">Advanced Plumbing Work</h3>
+              <div style="margin-top: 16px; display: flex; align-items: baseline; gap: 8px;">
+                <span style="color: var(--body);">From</span>
+                <span class="price-val">$449</span>
+              </div>
+              <hr class="divider" />
+              <p style="font-size: 15px; font-weight: 600;">Best for</p>
+              <p class="body-text" style="margin-top: 6px;">More involved jobs that need additional planning or labor.</p>
+              <p style="font-size: 15px; font-weight: 600; margin-top: 20px;">Includes</p>
+              <p class="body-text" style="margin-top: 6px;">Job assessment, proposed work scope, and a project-specific estimate.</p>
+            </div>
+            <a href="#contact" class="btn btn-outline plan-btn" data-service="Pipe Repair" style="width: 100%; margin-top: 32px;">Get an Estimate</a>
+          </article>
+        </div>
+
+        <p class="small-text reveal" style="margin: 32px auto 0; max-width: 760px; text-align: center; color: var(--body);">
+          Starting rates for standard jobs in the Austin metro area. Parts, after-hours visits, and larger projects are quoted separately.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-bg-page">
+      <div class="container faq-grid">
+        <div class="faq-sticky reveal">
+          <p class="eyebrow">QUESTIONS &amp; ANSWERS</p>
+          <h2 class="h2" style="margin-top: 12px;">Frequently Asked<br />Questions.</h2>
+          <p class="lead" style="margin-top: 16px;">Can’t find what you’re looking for? Our team is happy to help with your specific plumbing question.</p>
+          <div style="margin-top: 28px;">
+            <a href="#contact" class="btn btn-dark" style="min-width: 179px;">Contact Our Team</a>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" style="transition-delay: 0.08s;" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-bg-white">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">LET’S GET IT FLOWING</p>
+          <h2 class="h2" style="margin-top: 12px;">Tell Us What’s Going On.</h2>
+          <p class="lead" style="margin-top: 16px;">Have a leak, a stubborn drain, or a plumbing upgrade in mind? Send us a few details and our team will help you understand the next step.</p>
+
+          <div class="contact-rows">
+            <div class="contact-row">
+              <span class="contact-chip" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <p style="font-size: 14px; color: var(--body);">Phone</p>
+                <a href="tel:+15125550147" style="font-size: 15px; font-weight: 600; color: var(--purple);">(512) 555-0147</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-chip" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <div>
+                <p style="font-size: 14px; color: var(--body);">Email</p>
+                <a href="mailto:hello@pipevora.com" style="font-size: 15px; font-weight: 600; color: var(--purple);">hello@pipevora.com</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-chip" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <p style="font-size: 14px; color: var(--body);">Service Area</p>
+                <p style="font-size: 15px; font-weight: 600; color: var(--ink);">Austin, TX and nearby communities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card reveal" style="transition-delay: 0.08s;">
+          <form id="contactForm" class="form-stack" novalidate>
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="pvWebsite">Website</label>
+              <input id="pvWebsite" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="pvFullName">Full Name <span aria-hidden="true">*</span></label>
+                <input class="input-ctrl" id="pvFullName" name="fullName" type="text" placeholder="Jane Smith" autocomplete="name" required />
+                <p class="err-msg" id="err-fullName"></p>
+              </div>
+              <div>
+                <label class="field-label" for="pvEmail">Email Address <span aria-hidden="true">*</span></label>
+                <input class="input-ctrl" id="pvEmail" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required />
+                <p class="err-msg" id="err-email"></p>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div>
+                <label class="field-label" for="pvPhone">Phone Number</label>
+                <input class="input-ctrl" id="pvPhone" name="phone" type="tel" placeholder="(555) 000-0000" autocomplete="tel" />
+                <p class="err-msg" id="err-phone"></p>
+              </div>
+              <div>
+                <label class="field-label" for="pvService">Service Needed <span aria-hidden="true">*</span></label>
+                <div class="select-wrap">
+                  <select class="input-ctrl" id="pvService" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="Leak Repair">Leak Repair</option>
+                    <option value="Drain Cleaning">Drain Cleaning</option>
+                    <option value="Water Heater">Water Heater</option>
+                    <option value="Kitchen Plumbing">Kitchen Plumbing</option>
+                    <option value="Bathroom Plumbing">Bathroom Plumbing</option>
+                    <option value="Pipe Repair">Pipe Repair</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <svg class="select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </div>
+                <p class="err-msg" id="err-service"></p>
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label" for="pvDate">Preferred Appointment Date</label>
+              <input class="input-ctrl" id="pvDate" name="preferredDate" type="date" />
+              <p class="err-msg" id="err-preferredDate"></p>
+            </div>
+
+            <div>
+              <label class="field-label" for="pvMessage">Message</label>
+              <textarea class="input-ctrl" id="pvMessage" name="message" placeholder="Describe the issue, where it is in the property, and any useful details."></textarea>
+            </div>
+
+            <button type="submit" id="pvSubmit" class="btn btn-dark" style="width: 100%; height: 46px;">Request a Service</button>
+          </form>
+
+          <div id="pvSuccess" class="success-panel" role="status">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#6B67F0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <h3 class="h3" style="margin-top: 20px;">Thanks! We’ve received your request.</h3>
+            <p class="body-text" style="margin-top: 8px; max-width: 380px;">Our team will contact you shortly to confirm the details.</p>
+            <button type="button" id="pvReset" style="margin-top: 24px; background: none; border: 0; color: var(--purple); font-weight: 500; text-decoration: underline; text-underline-offset: 4px; cursor: pointer;">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#top" class="logo" aria-label="Pipevora Home">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </span>
+          <span class="logo-text" style="color: #fff;">Pipevora</span>
+        </a>
+        <p style="margin-top: 16px; font-size: 18px; line-height: 28px; color: rgba(255,255,255,0.68);">Plumbing Solutions. A Better Flow.</p>
+        <div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="#contact" class="btn btn-light" style="min-width: 156px;">Book a Service</a>
+          <a href="tel:+15125550147" class="btn btn-ghost-dark">Call (512) 555-0147</a>
+        </div>
+      </div>
+
+      <hr class="footer-hr" />
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Pipevora</h3>
+          <p style="margin-top: 18px; max-width: 240px; font-size: 14px; line-height: 21.7px; color: rgba(255,255,255,0.68);">
+            Pipevora provides practical plumbing solutions for homes and small businesses, with clear communication and care at every step.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#leak-repair">Leak Repair</a></li>
+            <li><a href="#drain-cleaning">Drain Cleaning</a></li>
+            <li><a href="#water-heater">Water Heater Services</a></li>
+            <li><a href="#kitchen-plumbing">Kitchen Plumbing</a></li>
+            <li><a href="#bathroom-plumbing">Bathroom Plumbing</a></li>
+            <li><a href="#pipe-repair">Pipe Repair</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+15125550147">(512) 555-0147</a></li>
+            <li><a href="mailto:hello@pipevora.com">hello@pipevora.com</a></li>
+            <li>Austin, TX and nearby communities</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-hr" style="margin-bottom: 32px;" />
+
+      <div class="footer-bottom">
+        <p>© <span id="footerYear"></span> Pipevora. All rights reserved.</p>
+        <div style="display: flex; gap: 24px;">
+          <a href="#contact">Privacy Policy</a>
+          <a href="#contact">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById("footerYear").textContent = String(new Date().getFullYear());
+
+    // Mobile Menu
+    const mobileToggle = document.getElementById("mobileToggle");
+    const mobilePanel = document.getElementById("mobilePanel");
+    mobileToggle.addEventListener("click", () => {
+      const open = mobilePanel.classList.toggle("open");
+      mobileToggle.setAttribute("aria-expanded", String(open));
+    });
+    mobilePanel.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobilePanel.classList.remove("open");
+        mobileToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Scroll-in reveals
+    const revealEls = document.querySelectorAll(".reveal");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      revealEls.forEach((el) => el.classList.add("is-visible"));
+    } else {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+    }
+
+    // FAQ Accordion (first open by default, multiple open allowed)
+    const faqItems = [
+      { q: "Do you offer emergency plumbing?", a: "Yes. We answer emergency calls 24/7 for burst pipes, major leaks, sewer backups, and no-hot-water situations anywhere in our service area." },
+      { q: "How soon can you visit?", a: "Most standard repairs are booked within 24 to 48 hours. For emergencies, a plumber is usually at your door within two hours." },
+      { q: "Will I receive an estimate before work begins?", a: "Always. Your plumber explains the problem, walks you through your options, and gives you a written price before any work starts." },
+      { q: "Are your plumbers licensed and insured?", a: "Yes. Every Pipevora plumber is licensed by the Texas State Board of Plumbing Examiners, and we carry full general liability and workers’ compensation coverage." },
+      { q: "Do you provide free estimates?", a: "Estimates for larger projects like repiping or water heater replacement are free. Diagnostic visits for repairs are credited toward the job if you go ahead." },
+      { q: "What payment methods do you accept?", a: "We accept all major credit and debit cards, Apple Pay, Google Pay, checks, and cash. Payment is due once the work is complete and you’re happy with it." },
+      { q: "Do you warranty your work?", a: "All workmanship is covered for 12 months. Parts and fixtures carry the manufacturer’s warranty, and we’ll register them for you where applicable." },
+      { q: "Which areas do you serve?", a: "We serve Austin, Round Rock, Cedar Park, Pflugerville, Georgetown, Leander, and Bee Cave. Not sure if you’re covered? Give us a call." }
+    ];
+
+    const faqList = document.getElementById("faqList");
+    faqItems.forEach((item, idx) => {
+      const card = document.createElement("div");
+      card.className = "faq-item" + (idx === 0 ? " open" : "");
+      card.innerHTML = `
+        <h3 style="margin:0;">
+          <button type="button" class="faq-trigger" aria-expanded="${idx === 0 ? "true" : "false"}">
+            <span class="faq-q">${item.q}</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+        </h3>
+        <div class="faq-panel">
+          <div class="faq-panel-inner"><p>${item.a}</p></div>
+        </div>
+      `;
+      const btn = card.querySelector(".faq-trigger");
+      btn.addEventListener("click", () => {
+        const isOpen = card.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(isOpen));
+      });
+      faqList.appendChild(card);
+    });
+
+    // Pricing pre-selection
+    const serviceSelect = document.getElementById("pvService");
+    document.querySelectorAll(".plan-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const svc = btn.getAttribute("data-service");
+        if (svc) serviceSelect.value = svc;
+      });
+    });
+
+    // Contact Form Validation
+    const dateInput = document.getElementById("pvDate");
+    const today = new Date();
+    const todayIso = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+    dateInput.setAttribute("min", todayIso);
+
+    const form = document.getElementById("contactForm");
+    const successPanel = document.getElementById("pvSuccess");
+    const resetBtn = document.getElementById("pvReset");
+    const formLoadedAt = Date.now();
+
+    function showErr(name, msg) {
+      const el = form.elements[name];
+      const err = document.getElementById("err-" + name);
+      if (!el || !err) return;
+      if (msg) {
+        el.classList.add("is-error");
+        el.setAttribute("aria-invalid", "true");
+        err.textContent = msg;
+        err.classList.add("visible");
+      } else {
+        el.classList.remove("is-error");
+        el.setAttribute("aria-invalid", "false");
+        err.textContent = "";
+        err.classList.remove("visible");
+      }
+    }
+
+    function validateField(name) {
+      const val = (form.elements[name]?.value || "").trim();
+      if (name === "fullName") {
+        if (!val) return showErr(name, "Please enter your full name."), false;
+        showErr(name, ""); return true;
+      }
+      if (name === "email") {
+        if (!val) return showErr(name, "Please enter your email address."), false;
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) return showErr(name, "Please enter a valid email address."), false;
+        showErr(name, ""); return true;
+      }
+      if (name === "phone") {
+        if (val) {
+          const digits = val.replace(/\D/g, "");
+          if (digits.length < 7 || digits.length > 15) return showErr(name, "Please enter a valid phone number (7 to 15 digits)."), false;
+        }
+        showErr(name, ""); return true;
+      }
+      if (name === "service") {
+        if (!val) return showErr(name, "Please select a service needed."), false;
+        showErr(name, ""); return true;
+      }
+      if (name === "preferredDate") {
+        if (val && val < todayIso) return showErr(name, "Preferred date cannot be in the past."), false;
+        showErr(name, ""); return true;
+      }
+      return true;
+    }
+
+    ["fullName", "email", "phone", "service", "preferredDate"].forEach((name) => {
+      const el = form.elements[name];
+      el.addEventListener("blur", () => validateField(name));
+      el.addEventListener("input", () => {
+        if (el.classList.contains("is-error")) validateField(name);
+      });
+      el.addEventListener("change", () => validateField(name));
+    });
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if ((form.elements.website.value || "").trim() !== "") return;
+      const fields = ["fullName", "email", "phone", "service", "preferredDate"];
+      let firstInvalid = null;
+      fields.forEach((name) => {
+        if (!validateField(name) && !firstInvalid) firstInvalid = form.elements[name];
+      });
+      if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+      }
+      if (Date.now() - formLoadedAt < 2000) {
+        setTimeout(() => {
+          form.style.display = "none";
+          successPanel.classList.add("visible");
+        }, 400);
+      } else {
+        form.style.display = "none";
+        successPanel.classList.add("visible");
+      }
+    });
+
+    resetBtn.addEventListener("click", () => {
+      form.reset();
+      ["fullName", "email", "phone", "service", "preferredDate"].forEach((n) => showErr(n, ""));
+      successPanel.classList.remove("visible");
+      form.style.display = "flex";
+    });
+  </script>
+</body>
+</html>
